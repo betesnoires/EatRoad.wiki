@@ -1,3 +1,5 @@
+
+***
 I will do a GIS master's degree at the University of Edinburgh!!!
 
 MSc GIS/
@@ -17,3 +19,5 @@ principles and practice of remote sensing 20
 visual analytics 20
 business geographics 10
 object orientated software engineering: spatial algorithms 10
+
+***
