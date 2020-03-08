@@ -1,9 +1,9 @@
 I will do a GIS master's degree at the University of Edinburgh!!!
 
-MSc GIS
-School of Geoscience
-College of science and engineering
-The University of Edinburgh
+MSc GIS/
+School of Geoscience/
+College of science and engineering/
+The University of Edinburgh/
 
 180 credits----120 credits for compulsory courses and 60 credits for optional courses
 compulsory courses:
